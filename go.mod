@@ -6,7 +6,7 @@ require (
 	github.com/evanw/esbuild v0.28.2
 	github.com/ianlancetaylor/demangle v0.0.0-20261012173340-cbb8aaea4290
 	github.com/jinzhu/inflection v1.0.0
-	github.com/mark3labs/mcp-go v1.6.0
+	github.com/mark3labs/mcp-go v1.7.0
 	github.com/microsoft/typescript-go/shim v0.0.0
 	github.com/scip-code/scip/bindings/go/scip v0.10.0
 	github.com/sqlc-dev/oliphant v0.2.0
