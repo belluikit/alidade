@@ -9,8 +9,8 @@ require (
 	github.com/mark3labs/mcp-go v1.7.0
 	github.com/microsoft/typescript-go/shim v0.0.0
 	github.com/scip-code/scip/bindings/go/scip v0.10.0
-	github.com/sqlc-dev/oliphant v0.2.0
-	github.com/tommie/v8go v0.44.0
+	github.com/sqlc-dev/oliphant v0.2.1
+	github.com/tommie/v8go v0.45.0
 	github.com/trendvidia/caliper v1.7.0
 	github.com/trendvidia/chameleon v0.28.0
 	github.com/trendvidia/goasm v1.1.1
@@ -38,13 +38,13 @@ require (
 	github.com/sourcegraph/beaut v0.0.0-20240611013027-627e4c25335a // indirect
 	github.com/spf13/cast v1.7.1 // indirect
 	github.com/tidwall/btree v1.8.2 // indirect
-	github.com/tommie/v8go/deps/android_amd64 v0.0.0-20261112083347-f9d7c8453194 // indirect
-	github.com/tommie/v8go/deps/android_arm64 v0.0.0-20261112083347-f9d7c8453194 // indirect
-	github.com/tommie/v8go/deps/darwin_amd64 v0.0.0-20261112083347-f9d7c8453194 // indirect
-	github.com/tommie/v8go/deps/darwin_arm64 v0.0.0-20261112083347-f9d7c8453194 // indirect
-	github.com/tommie/v8go/deps/linux_amd64 v0.0.0-20261112083347-f9d7c8453194 // indirect
-	github.com/tommie/v8go/deps/linux_arm64 v0.0.0-20261112083347-f9d7c8453194 // indirect
-	github.com/tommie/v8go/deps/windows_amd64 v0.0.0-20261112083347-f9d7c8453194 // indirect
+	github.com/tommie/v8go/deps/android_amd64 v0.0.0-20261205081245-0b015d583a76 // indirect
+	github.com/tommie/v8go/deps/android_arm64 v0.0.0-20261205081245-0b015d583a76 // indirect
+	github.com/tommie/v8go/deps/darwin_amd64 v0.0.0-20261205081245-0b015d583a76 // indirect
+	github.com/tommie/v8go/deps/darwin_arm64 v0.0.0-20261205081245-0b015d583a76 // indirect
+	github.com/tommie/v8go/deps/linux_amd64 v0.0.0-20261205081245-0b015d583a76 // indirect
+	github.com/tommie/v8go/deps/linux_arm64 v0.0.0-20261205081245-0b015d583a76 // indirect
+	github.com/tommie/v8go/deps/windows_amd64 v0.0.0-20261205081245-0b015d583a76 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
 	github.com/zeebo/xxh3 v1.1.0 // indirect
 	golang.org/x/exp v0.0.0-20250911091902-df9299821621 // indirect
