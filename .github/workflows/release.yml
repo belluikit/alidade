@@ -145,7 +145,7 @@ jobs:
       - name: Attach to the release
         # Pinned by commit, not tag: this job can write releases, and a
         # moved tag would run someone else's code with that right (#101).
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3.1.0
         with:
           tag_name: ${{ github.event.inputs.tag || github.ref_name }}
           files: dist/*
